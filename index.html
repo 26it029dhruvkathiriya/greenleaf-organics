@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Dhruv Kathiriya - Front-End Developer">
+    <meta name="description" content="GreenLeaf Organics Pvt. Ltd. - Certified Farm-to-Table Organic Foods and Cold-Pressed Oils">
+    <meta name="keywords" content="Organic Food, Cold Pressed Oil, A2 Ghee, Sustainable Farming, GreenLeaf Organics">
+    <title>GreenLeaf Organics Pvt. Ltd. | Pure Farm-to-Table Excellence</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Header, Logo & Semantic Navigation -->
+    <header>
+        <div>
+            <div class="brand">
+                <img src="logo.svg" alt="GreenLeaf Organics logo" width="64" height="64">
+                <div>
+                    <h1>GreenLeaf Organics Pvt. Ltd.</h1>
+                    <p>"Cultivating Purity, Delivering Health — 100% Certified Organic"</p>
+                </div>
+            </div>
+            <nav aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#catalog">Price Catalog</a></li>
+                    <li><a href="#quality">Quality Metrics</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#contact">Order &amp; Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Featured Image Banner -->
+        <section id="banner">
+            <figure>
+                <img src="veg.jpeg" alt="Freshly harvested organic vegetables, grains and pulses on a wooden table" width="624" height="464">
+                <figcaption><strong>Direct From Certified Organic Farms:</strong> Zero synthetic pesticides, zero chemical fertilizers, 100% traceability.</figcaption>
+            </figure>
+        </section>
+
+        <!-- About the company -->
+        <section id="about">
+            <h2>About GreenLeaf Organics</h2>
+            <p>
+                Founded in <time datetime="2024-06">June 2024</time>, <strong>GreenLeaf Organics Pvt. Ltd.</strong> bridges the gap between ethical Indian farmers and health-conscious families. Every batch undergoes strict laboratory testing under <abbr title="National Programme for Organic Production">NPOP</abbr> and <abbr title="Food Safety and Standards Authority of India">FSSAI</abbr> Jaivik Bharat standards.
+            </p>
+            <blockquote>
+                <p>"When we heal the soil, we heal ourselves. Every product at GreenLeaf carries a QR-verified farm origin certificate."</p>
+                <p><em>— Managing Director, GreenLeaf Organics</em></p>
+            </blockquote>
+        </section>
+
+        <!-- Products using article elements -->
+        <section id="products">
+            <h2>Signature Organic Categories</h2>
+            <div class="product-grid">
+                <article>
+                    <h3>Wood-Pressed (Kachi Ghani) Oils</h3>
+                    <p>Extracted below 35°C using traditional wooden <em>chekku</em> mills to preserve antioxidants, natural aroma, and essential fatty acids.</p>
+                    <ul>
+                        <li>Cold-Pressed Groundnut Oil</li>
+                        <li>Black Sesame (Til) Oil</li>
+                        <li>Virgin Coconut Oil</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Indigenous Heirloom Grains</h3>
+                    <p>Unpolished, stone-ground millets and pulses grown using rainwater harvesting and natural Jeevamrut bio-fertilizers.</p>
+                    <ul>
+                        <li>Khapli (Emmer) Wheat Flour</li>
+                        <li>Unpolished Toor &amp; Moong Dal</li>
+                        <li>Foxtail &amp; Finger Millets (Ragi)</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Vedic A2 Dairy &amp; Forest Honey</h3>
+                    <p>Ethically sourced from free-grazing indigenous Gir cows and wild forest apiaries with zero antibiotics or sugar adulteration.</p>
+                    <ul>
+                        <li>Bilona Churned A2 Gir Cow Ghee</li>
+                        <li>Raw Multiflora Forest Honey</li>
+                        <li>Organic Palm Jaggery Powder</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Price table -->
+        <section id="catalog">
+            <h2>Monthly Organic Basket &amp; Bulk Pricing</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption><strong>Updated Wholesale &amp; Retail Price List (Effective November 2026)</strong></caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">SKU Code</th>
+                            <th scope="col">Product Name</th>
+                            <th scope="col">Net Quantity</th>
+                            <th scope="col">Purity Score</th>
+                            <th scope="col">Price (INR)</th>
+                            <th scope="col">Stock Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>GL-OIL-01</td>
+                            <td>Cold-Pressed Groundnut Oil (Glass Bottle)</td>
+                            <td>1000 ml</td>
+                            <td><meter value="0.99" min="0" max="1">99%</meter> 99% Pure</td>
+                            <td>₹420</td>
+                            <td>In Stock</td>
+                        </tr>
+                        <tr>
+                            <td>GL-GHE-02</td>
+                            <td>Vedic Bilona A2 Gir Cow Ghee</td>
+                            <td>500 ml</td>
+                            <td><meter value="1.0" min="0" max="1">100%</meter> 100% Pure</td>
+                            <td>₹890</td>
+                            <td>In Stock</td>
+                        </tr>
+                        <tr>
+                            <td>GL-GRN-03</td>
+                            <td>Organic Khapli Wheat Atta (Stone Ground)</td>
+                            <td>5 kg</td>
+                            <td><meter value="0.98" min="0" max="1">98%</meter> 98% Pure</td>
+                            <td>₹540</td>
+                            <td>Limited Batch</td>
+                        </tr>
+                        <tr>
+                            <td>GL-HNY-04</td>
+                            <td>Unprocessed Wild Forest Honey</td>
+                            <td>500 g</td>
+                            <td><meter value="0.99" min="0" max="1">99%</meter> 99% Pure</td>
+                            <td>₹480</td>
+                            <td>In Stock</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4" class="right"><strong>Complete Family Starter Combo (All 4 Items):</strong></td>
+                            <td colspan="2"><strong>₹2,100 (Save ₹230)</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sustainability metrics -->
+        <section id="quality">
+            <h2>2026 Sustainability &amp; Farm Impact Goals</h2>
+            <p>Plastic-Free Glass &amp; Kraft Packaging Adoption: <progress value="92" max="100">92%</progress> <strong>92%</strong></p>
+            <p>Direct Farmer Fair-Trade Partner Network: <progress value="85" max="100">85%</progress> <strong>85% (420+ Farms)</strong></p>
+        </section>
+
+        <!-- FAQs using details and summary -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <details>
+                <summary><strong>How can I verify if my GreenLeaf product is genuinely organic?</strong></summary>
+                <p>Every jar and bottle comes with a unique Batch ID and NPOP traceability code that links directly to the farm harvest date and lab residue report.</p>
+            </details>
+            <details>
+                <summary><strong>Why is Wood-Pressed (Kachi Ghani) oil better than refined oil?</strong></summary>
+                <p>Refined oils use high heat and chemical solvents like hexane, destroying vitamins. Our wooden press keeps temperatures under 35°C, preserving natural nutrients.</p>
+            </details>
+            <details>
+                <summary><strong>Do you offer subscription deliveries across Gujarat?</strong></summary>
+                <p>Yes! We offer weekly and monthly doorstep subscriptions in Anand, Surat, Vadodara, and Ahmedabad with zero delivery charges.</p>
+            </details>
+        </section>
+
+        <!-- Sidebar offer -->
+        <aside>
+            <fieldset>
+                <legend><strong>Exclusive First-Order Offer</strong></legend>
+                <p>Mention Promo Code <strong>ORGANIC2026</strong> in the inquiry form below to receive a complimentary 100g jar of Organic Turmeric Powder!</p>
+            </fieldset>
+        </aside>
+
+        <!-- Contact information, form and map -->
+        <section id="contact">
+            <h2>Order &amp; Contact</h2>
+            <div class="contact-layout">
+
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Your Details</legend>
+                        <div class="field">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname" required autocomplete="name">
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required autocomplete="email">
+                        </div>
+                        <div class="field">
+                            <label for="phone">Mobile Number</label>
+                            <input type="tel" id="phone" name="phone" pattern="[6-9][0-9]{9}" title="Enter a 10-digit Indian mobile number" required autocomplete="tel">
+                        </div>
+                        <div class="field">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city" list="city-list">
+                            <datalist id="city-list">
+                                <option value="Anand"></option>
+                                <option value="Surat"></option>
+                                <option value="Vadodara"></option>
+                                <option value="Ahmedabad"></option>
+                            </datalist>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Your Inquiry</legend>
+                        <div class="field">
+                            <label for="category">Product Category</label>
+                            <select id="category" name="category">
+                                <option value="oils">Wood-Pressed Oils</option>
+                                <option value="grains">Heirloom Grains</option>
+                                <option value="dairy">A2 Dairy &amp; Forest Honey</option>
+                                <option value="combo">Family Starter Combo</option>
+                            </select>
+                        </div>
+                        <div class="field inline">
+                            <span>Order Type:</span>
+                            <input type="radio" id="retail" name="ordertype" value="retail" checked>
+                            <label for="retail">Retail</label>
+                            <input type="radio" id="bulk" name="ordertype" value="bulk">
+                            <label for="bulk">Bulk</label>
+                            <input type="radio" id="subscription" name="ordertype" value="subscription">
+                            <label for="subscription">Subscription</label>
+                        </div>
+                        <div class="field">
+                            <label for="message">Message / Promo Code</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit">Send inquiry</button>
+                    <button type="reset">Clear form</button>
+                </form>
+
+                <div>
+                    <h3>Visit or Call Us</h3>
+                    <address>
+                        GreenLeaf Organics Pvt. Ltd.<br>
+                        Alkapuri, Vadodara, Gujarat, India<br>
+                        Phone: <a href="tel:+910000000000">+91 00000 00000</a><br>
+                        Email: <a href="mailto:info@greenleaforganics.example">info@greenleaforganics.example</a>
+                    </address>
+                    <iframe title="GreenLeaf Organics location map" src="https://www.openstreetmap.org/export/embed.html?bbox=73.10%2C22.25%2C73.30%2C22.37&amp;layer=mapnik"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <p>&copy; 2026 GreenLeaf Organics Pvt. Ltd. All rights reserved.</p>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#faq">FAQs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <p>Website designed by Dhruv Kathiriya</p>
+        </div>
+    </footer>
+
+</body>
+</html>

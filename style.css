@@ -1,0 +1,169 @@
+:root {
+  --green: #2f6b3a;
+  --leaf: #e8f5d9;
+  --ink: #1f2a1f;
+  --line: #c9d8bf;
+  --accent: #b5651d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: #fbfdf7;
+  line-height: 1.6;
+}
+
+main, header > div, footer > div {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+a { color: var(--green); }
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Header */
+header {
+  background: var(--leaf);
+  border-bottom: 3px solid var(--green);
+  padding: 1rem 0;
+}
+header > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.brand { display: flex; align-items: center; gap: 1rem; }
+.brand img { width: 64px; height: 64px; }
+.brand h1 { margin: 0; font-size: 1.6rem; color: var(--green); }
+.brand p { margin: 0; font-style: italic; }
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+nav a { text-decoration: none; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+
+/* Sections */
+section { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+h2 { color: var(--green); margin-top: 0; }
+
+#banner { padding-top: 1.5rem; }
+figure { margin: 0; }
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+figcaption { padding: 0.5rem 0; font-size: 0.95rem; }
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  border-left: 4px solid var(--green);
+  background: var(--leaf);
+}
+
+/* Product articles */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.product-grid article {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem;
+  background: #fff;
+}
+.product-grid h3 { margin-top: 0; color: var(--green); }
+
+/* Table */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+caption { padding: 0.5rem; text-align: left; }
+th, td { border: 1px solid var(--line); padding: 0.6rem; text-align: left; }
+thead th { background: var(--green); color: #fff; }
+tfoot td { background: var(--leaf); }
+.right { text-align: right; }
+
+/* Progress */
+progress { width: 220px; max-width: 100%; vertical-align: middle; }
+
+/* FAQ */
+details {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  margin-bottom: 0.75rem;
+  background: #fff;
+}
+summary { cursor: pointer; }
+
+/* Aside */
+aside { padding: 1.5rem 0; }
+fieldset { border: 2px dashed var(--accent); border-radius: 6px; padding: 0.75rem 1rem; }
+
+/* Form */
+form fieldset { border: 1px solid var(--line); margin-bottom: 1rem; background: #fff; }
+.field { margin-bottom: 0.9rem; }
+label { display: block; font-weight: bold; margin-bottom: 0.25rem; }
+input[type="text"], input[type="email"], input[type="tel"],
+select, textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid #8aa17f;
+  border-radius: 4px;
+}
+.inline label { display: inline; font-weight: normal; margin-right: 1rem; }
+button {
+  font: inherit;
+  background: var(--green);
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 0.6rem 1.4rem;
+  cursor: pointer;
+}
+button[type="reset"] { background: #6b6b6b; margin-left: 0.5rem; }
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+iframe { width: 100%; height: 300px; border: 1px solid var(--line); border-radius: 6px; }
+
+/* Footer */
+footer {
+  background: var(--green);
+  color: #fff;
+  padding: 1.5rem 0;
+  margin-top: 1.5rem;
+}
+footer a { color: #fff; }
+footer ul { list-style: none; padding: 0; margin: 0.5rem 0; display: flex; flex-wrap: wrap; gap: 1rem; }
+address { font-style: normal; }
+
+@media (max-width: 600px) {
+  .brand h1 { font-size: 1.25rem; }
+}
